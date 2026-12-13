@@ -8,7 +8,7 @@
 <rect x="250.0" y="6.0" width="12.0" height="12.0" rx="3" fill="#d4d4d8" stroke="#d4d4d8" stroke-width="1"/>
 <text x="268.0" y="16.5" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">No code: the user chooses</text>
 <rect x="444.0" y="6.0" width="12.0" height="12.0" rx="3" fill="#c2570c" stroke="#c2570c" stroke-width="1"/>
-<text x="462.0" y="16.5" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">Wrong code</text>
+<text x="462.0" y="16.5" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#18181b" text-anchor="start" font-weight="400">Wrong match</text>
 <text x="184.0" y="60.0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="500" letter-spacing="0.08em">92 NAMES THAT SHOULD MATCH</text>
 <text x="480.0" y="60.0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="500" letter-spacing="0.08em">56 THAT SHOULD MATCH NOTHING</text>
 <text x="170.0" y="90.5" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#18181b" text-anchor="end" font-weight="400">Exact official name</text>

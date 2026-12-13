@@ -174,7 +174,7 @@ def fig_b():
     for v in range(0, xmax + 1, 2):
         b.append(mono(sx(v), B + 18, f"{v}%", 10, MUTED, "middle"))
     b.append(f'<line x1="{L}" x2="{R}" y1="{B}" y2="{B}" stroke="{LIGHT}"/>')
-    b.append(t(R, B + 40, "Wrong codes, share of all 148 names →", 11.5, MUTED, "end"))
+    b.append(t(R, B + 40, "Wrong matches, share of all 148 names →", 11.5, MUTED, "end"))
     b.append(t(L - 50, 14, "↑ Right place first time, share of the 92 names that should match", 11.5, MUTED))
 
     pts = {}
@@ -219,8 +219,8 @@ def fig_b():
                               f"Sudan Atlas gets {ar['right'] - fr['right']} more right",
                               f"and {fr['wrong'] - ar['wrong']} fewer wrong than fuzzy matching at 70."]):
         b.append(t(mx, my + 16 * k, line, 11.5, SIGNAL, "end", 600))
-    return svg("b", W, H, b, "Finding the right place against giving wrong codes",
-               "Each method on the independent test, by right first time and wrong codes. Lookups find 30 to 49 % with "
+    return svg("b", W, H, b, "Finding the right place against giving wrong matches",
+               "Each method on the independent test, by right first time and wrong matches. Lookups find 30 to 49 % with "
                "0 to 2 % wrong. Sudan Atlas finds 90 % with 6.8 % wrong; loose fuzzy matching, answering about as often, "
                "finds 75 % with 9.5 % wrong.")
 
@@ -276,7 +276,7 @@ def fig_d():
     p1x, p1w = label_w + 14, 270
     p2x, p2w = p1x + p1w + 26, 160
     b = []
-    legend = [(RIGHT_MARK, "Right"), (NODATA, "No code: the user chooses"), (WRONG_MARK, "Wrong code")]
+    legend = [(RIGHT_MARK, "Right"), (NODATA, "No code: the user chooses"), (WRONG_MARK, "Wrong match")]
     lx = p1x
     for color, name in legend:
         b.append(rect(lx, 6, 12, 12, color, color, 3))
