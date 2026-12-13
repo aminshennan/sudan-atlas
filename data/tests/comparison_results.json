@@ -1,0 +1,285 @@
+{
+ "cutoff": 90,
+ "results": [
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "Exact official name",
+   "names": 299,
+   "should_match": 253,
+   "right": 18,
+   "wrong": 0,
+   "no_answer": 235
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "Normalised official name",
+   "names": 299,
+   "should_match": 253,
+   "right": 45,
+   "wrong": 0,
+   "no_answer": 208
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "Normalised name or reviewed variant",
+   "names": 299,
+   "should_match": 253,
+   "right": 139,
+   "wrong": 0,
+   "no_answer": 114
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "General-purpose fuzzy matching (WRatio, cut-off 90)",
+   "names": 299,
+   "should_match": 253,
+   "right": 67,
+   "wrong": 2,
+   "no_answer": 184
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "General-purpose fuzzy matching (WRatio, looser cut-off 70)",
+   "names": 299,
+   "should_match": 253,
+   "right": 177,
+   "wrong": 12,
+   "no_answer": 69
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "Sudan Atlas without variant spellings",
+   "names": 299,
+   "should_match": 253,
+   "right": 197,
+   "wrong": 1,
+   "no_answer": 55
+  },
+  {
+   "test_set": "first",
+   "state_hint": true,
+   "method": "Sudan Atlas (as released)",
+   "names": 299,
+   "should_match": 253,
+   "right": 240,
+   "wrong": 0,
+   "no_answer": 13
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "Exact official name",
+   "names": 299,
+   "should_match": 253,
+   "right": 18,
+   "wrong": 0,
+   "no_answer": 235
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "Normalised official name",
+   "names": 299,
+   "should_match": 253,
+   "right": 43,
+   "wrong": 0,
+   "no_answer": 210
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "Normalised name or reviewed variant",
+   "names": 299,
+   "should_match": 253,
+   "right": 124,
+   "wrong": 0,
+   "no_answer": 129
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "General-purpose fuzzy matching (WRatio, cut-off 90)",
+   "names": 299,
+   "should_match": 253,
+   "right": 53,
+   "wrong": 6,
+   "no_answer": 194
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "General-purpose fuzzy matching (WRatio, looser cut-off 70)",
+   "names": 299,
+   "should_match": 253,
+   "right": 138,
+   "wrong": 38,
+   "no_answer": 89
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "Sudan Atlas without variant spellings",
+   "names": 299,
+   "should_match": 253,
+   "right": 175,
+   "wrong": 4,
+   "no_answer": 77
+  },
+  {
+   "test_set": "first",
+   "state_hint": false,
+   "method": "Sudan Atlas (as released)",
+   "names": 299,
+   "should_match": 253,
+   "right": 215,
+   "wrong": 7,
+   "no_answer": 37
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "Exact official name",
+   "names": 148,
+   "should_match": 92,
+   "right": 28,
+   "wrong": 0,
+   "no_answer": 64
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "Normalised official name",
+   "names": 148,
+   "should_match": 92,
+   "right": 29,
+   "wrong": 2,
+   "no_answer": 63
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "Normalised name or reviewed variant",
+   "names": 148,
+   "should_match": 92,
+   "right": 45,
+   "wrong": 3,
+   "no_answer": 47
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "General-purpose fuzzy matching (WRatio, cut-off 90)",
+   "names": 148,
+   "should_match": 92,
+   "right": 38,
+   "wrong": 2,
+   "no_answer": 54
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "General-purpose fuzzy matching (WRatio, looser cut-off 70)",
+   "names": 148,
+   "should_match": 92,
+   "right": 69,
+   "wrong": 14,
+   "no_answer": 22
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "Sudan Atlas without variant spellings",
+   "names": 148,
+   "should_match": 92,
+   "right": 72,
+   "wrong": 6,
+   "no_answer": 20
+  },
+  {
+   "test_set": "independent",
+   "state_hint": true,
+   "method": "Sudan Atlas (as released)",
+   "names": 148,
+   "should_match": 92,
+   "right": 83,
+   "wrong": 10,
+   "no_answer": 8
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "Exact official name",
+   "names": 148,
+   "should_match": 92,
+   "right": 29,
+   "wrong": 0,
+   "no_answer": 63
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "Normalised official name",
+   "names": 148,
+   "should_match": 92,
+   "right": 31,
+   "wrong": 2,
+   "no_answer": 61
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "Normalised name or reviewed variant",
+   "names": 148,
+   "should_match": 92,
+   "right": 47,
+   "wrong": 3,
+   "no_answer": 45
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "General-purpose fuzzy matching (WRatio, cut-off 90)",
+   "names": 148,
+   "should_match": 92,
+   "right": 40,
+   "wrong": 5,
+   "no_answer": 50
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "General-purpose fuzzy matching (WRatio, looser cut-off 70)",
+   "names": 148,
+   "should_match": 92,
+   "right": 64,
+   "wrong": 21,
+   "no_answer": 23
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "Sudan Atlas without variant spellings",
+   "names": 148,
+   "should_match": 92,
+   "right": 72,
+   "wrong": 8,
+   "no_answer": 19
+  },
+  {
+   "test_set": "independent",
+   "state_hint": false,
+   "method": "Sudan Atlas (as released)",
+   "names": 148,
+   "should_match": 92,
+   "right": 84,
+   "wrong": 14,
+   "no_answer": 6
+  }
+ ]
+}
