@@ -1,6 +1,8 @@
 ---
 title: "Matching messy Sudanese place names to official codes: the Sudan Atlas matcher and its evaluation"
-author: "Amin Shennan, Independent researcher"
+author:
+  - "Amin Shennan · Independent researcher"
+  - "ORCID [0009-0002-7561-1343](https://orcid.org/0009-0002-7561-1343) · [aminshennan@gmail.com](mailto:aminshennan@gmail.com)"
 date: "Technical report, version 1, 13 December 2026"
 abstract: |
   Humanitarian data on Sudan names its states and localities in many spellings: Arabic and English, with and without articles, transliterated in different ways, as a town instead of its locality, or with typing errors. To be joined, mapped or compared, each name must be turned into the official place code (P-code) of the Common Operational Dataset of administrative boundaries (COD-AB). This report describes Sudan Atlas, an open toolkit whose matcher does this for Sudan's 18 states, the Abyei PCA area and 189 localities, and measures it. The matcher normalises a name, looks it up among official names and 1,180 reviewed variant spellings, and otherwise compares it with every allowed place using several string similarities at once. It returns a code only when the best place scores at least 0.82 and beats the next by 0.05; otherwise it asks. On an independent, preregistered test of 148 names from 16 datasets on the Humanitarian Data Exchange, never used to build or tune it, the matcher found the right place first time for 90.2 % of the names that should match (95 % interval 82–95 %), and gave a wrong code for 6.8 % of all names (4–12 %), nine of the ten for names that should have matched nothing, such as villages, camps and markets. Matching exact official names found 30.4 %; normalised names and reviewed variants 48.9 %; and a general-purpose fuzzy matcher 41.3 % at a cut-off chosen like the matcher's own threshold, or 75.0 % with 9.5 % wrong matches at a looser one. The variants table and the combined similarity each account for a large share of the gain. An attempt to extend the matcher to village names failed a preregistered test and was removed. The toolkit, data, test sets and the code for every figure in this report are openly available.
@@ -231,25 +233,25 @@ The software, the analyses and the drafting of this report were done with the he
 
 # References
 
-[1] Inter-Agency Standing Committee. *IASC Guidelines on Common Operational Datasets in Disaster Preparedness and Response*. 2010.
+[1] Inter-Agency Standing Committee. *IASC Guidelines: Common Operational Datasets (CODs) in Disaster Preparedness and Response*. Endorsed by the IASC Working Group, 1 November 2010.
 
 [2] UN OCHA. *Sudan – Subnational Administrative Boundaries* (COD-AB, version 3). Humanitarian Data Exchange. https://data.humdata.org/dataset/cod-ab-sdn
 
-[3] N. Habash, A. Soudi, T. Buckwalter. On Arabic transliteration. In A. Soudi, A. van den Bosch, G. Neumann (eds.), *Arabic Computational Morphology*, Springer, 2007, pp. 15–22.
+[3] N. Habash, A. Soudi, T. Buckwalter. On Arabic transliteration. In A. Soudi, A. van den Bosch, G. Neumann (eds.), *Arabic Computational Morphology: Knowledge-based and Empirical Methods*, Springer, 2007, pp. 15–22. https://doi.org/10.1007/978-1-4020-6046-5_2
 
 [4] GeoNames geographical database. https://www.geonames.org
 
-[5] D. Vrandečić, M. Krötzsch. Wikidata: a free collaborative knowledgebase. *Communications of the ACM* 57(10):78–85, 2014.
+[5] D. Vrandečić, M. Krötzsch. Wikidata: a free collaborative knowledgebase. *Communications of the ACM* 57(10):78–85, 2014. https://doi.org/10.1145/2629489
 
-[6] D. Runfola et al. geoBoundaries: a global database of political administrative boundaries. *PLOS ONE* 15(4):e0231866, 2020.
+[6] D. Runfola et al. geoBoundaries: a global database of political administrative boundaries. *PLOS ONE* 15(4):e0231866, 2020. https://doi.org/10.1371/journal.pone.0231866
 
-[7] V. I. Levenshtein. Binary codes capable of correcting deletions, insertions, and reversals. *Soviet Physics Doklady* 10(8):707–710, 1966.
+[7] V. I. Levenshtein. Binary codes capable of correcting deletions, insertions, and reversals. *Soviet Physics Doklady* 10(8):707–710, 1966. Russian original: *Doklady Akademii Nauk SSSR* 163(4):845–848, 1965.
 
 [8] Sudan Atlas. Independent test of the matcher: protocol and results. `docs/MATCHER_HOLDOUT.md` in [12].
 
-[9] E. B. Wilson. Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association* 22(158):209–212, 1927.
+[9] E. B. Wilson. Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association* 22(158):209–212, 1927. https://doi.org/10.1080/01621459.1927.10502953
 
-[10] M. Bachmann. RapidFuzz: rapid fuzzy string matching in Python. https://github.com/rapidfuzz/RapidFuzz
+[10] M. Bachmann. RapidFuzz: rapid fuzzy string matching (Python library, version 3.14). https://github.com/rapidfuzz/RapidFuzz
 
 [11] Sudan Atlas. Matcher evaluation (first test set). `docs/MATCHER_EVALUATION.md` in [12].
 
