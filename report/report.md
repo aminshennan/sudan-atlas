@@ -39,7 +39,7 @@ The places are those of COD-AB Sudan, version 3 (v03), published on the Humanita
 
 ## 2.2 Variant spellings
 
-Variant spellings come from sources independent of the test data: GeoNames [4] (453 spellings, including towns of 10,000 people or more), Wikidata [5] (172), the alternative names in COD-AB itself (20), geoBoundaries [6] (1), and five added by hand. A further 607 town names come from OpenStreetMap places tagged *city* or *town*, through the Humanitarian OpenStreetMap Team export on HDX; they are kept in a separate file because of their licence.
+Variant spellings come from sources independent of the test data: GeoNames [4] (416 spellings, including towns of 10,000 people or more), Wikidata [5] (154), the alternative names in COD-AB itself (12), geoBoundaries [6] (1), and five added by hand; a spelling found in several sources cites them all. A further 607 town names come from OpenStreetMap places tagged *city* or *town*, through the Humanitarian OpenStreetMap Team export on HDX; they are kept in a separate file because of their licence.
 
 An external record is linked to a P-code before its names are used. Within its parent state or near its location, its name must be similar to the place's (a similarity of at least 0.80) and clearly ahead of the next place (by 0.10); anywhere else in the country it must be near-identical (0.92). geoBoundaries features link by position and Wikidata states by their ISO 3166-2 codes. Records that do not link clearly are reported, not guessed.
 

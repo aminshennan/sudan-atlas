@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">What each method does with every name</title>
+<desc id="d">Stacked bars for seven methods on the independent test: how many of the 92 matchable names each gets right, leaves without a code or sends to a wrong place, and how many of the 56 non-places it wrongly gives a code.</desc>
+<rect width="680" height="360" fill="#ffffff"/>
+<rect x="200" y="12" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="217.0" y="22.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" font-weight="normal" font-style="normal">right outcome</text>
+<rect x="301.3" y="12" width="12" height="12" rx="2" fill="#d4d4d4"/>
+<text x="318.3" y="22.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" font-weight="normal" font-style="normal">no code, left to the user</text>
+<rect x="475.8" y="12" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="492.8" y="22.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" font-weight="normal" font-style="normal">wrong code</text>
+<text x="200.0" y="50.0" font-size="10.5" fill="#5a5a5a" text-anchor="start" font-weight="bold" font-style="normal">92 names that should match</text>
+<text x="490.0" y="50.0" font-size="10.5" fill="#5a5a5a" text-anchor="start" font-weight="bold" font-style="normal">56 that should match nothing</text>
+<text x="190.0" y="75.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Exact official name</text>
+<rect x="200.0" y="62" width="77.1" height="18" rx="2" fill="#257de0"/>
+<text x="238.6" y="75.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">28</text>
+<rect x="279.1" y="62" width="178.9" height="18" rx="2" fill="#d4d4d4"/>
+<text x="368.6" y="75.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">64</text>
+<rect x="490.0" y="62" width="158.0" height="18" rx="2" fill="#257de0"/>
+<text x="569.0" y="75.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">56</text>
+<text x="190.0" y="109.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Normalised name</text>
+<rect x="200.0" y="96" width="80.0" height="18" rx="2" fill="#257de0"/>
+<text x="240.0" y="109.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">29</text>
+<rect x="282.0" y="96" width="176.0" height="18" rx="2" fill="#d4d4d4"/>
+<text x="370.0" y="109.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">63</text>
+<rect x="490.0" y="96" width="152.3" height="18" rx="2" fill="#257de0"/>
+<text x="566.1" y="109.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">54</text>
+<rect x="644.3" y="96" width="3.7" height="18" rx="2" fill="#f47230"/>
+<text x="190.0" y="143.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Normalised name or variant</text>
+<rect x="200.0" y="130" width="125.2" height="18" rx="2" fill="#257de0"/>
+<text x="262.6" y="143.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">45</text>
+<rect x="327.2" y="130" width="130.8" height="18" rx="2" fill="#d4d4d4"/>
+<text x="392.6" y="143.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">47</text>
+<rect x="490.0" y="130" width="149.4" height="18" rx="2" fill="#257de0"/>
+<text x="564.7" y="143.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">53</text>
+<rect x="641.4" y="130" width="6.6" height="18" rx="2" fill="#f47230"/>
+<text x="190.0" y="177.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Fuzzy matching, cut-off 90</text>
+<rect x="200.0" y="164" width="105.4" height="18" rx="2" fill="#257de0"/>
+<text x="252.7" y="177.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">38</text>
+<rect x="307.4" y="164" width="150.6" height="18" rx="2" fill="#d4d4d4"/>
+<text x="382.7" y="177.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">54</text>
+<rect x="490.0" y="164" width="152.3" height="18" rx="2" fill="#257de0"/>
+<text x="566.1" y="177.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">54</text>
+<rect x="644.3" y="164" width="3.7" height="18" rx="2" fill="#f47230"/>
+<text x="190.0" y="211.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Fuzzy matching, cut-off 70</text>
+<rect x="200.0" y="198" width="193.0" height="18" rx="2" fill="#257de0"/>
+<text x="296.5" y="211.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">69</text>
+<rect x="395.0" y="198" width="60.2" height="18" rx="2" fill="#d4d4d4"/>
+<text x="425.1" y="211.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">22</text>
+<rect x="457.2" y="198" width="1.0" height="18" rx="2" fill="#f47230"/>
+<rect x="490.0" y="198" width="120.9" height="18" rx="2" fill="#257de0"/>
+<text x="550.4" y="211.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">43</text>
+<rect x="612.9" y="198" width="35.1" height="18" rx="2" fill="#f47230"/>
+<text x="630.4" y="211.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">13</text>
+<text x="190.0" y="245.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="normal" font-style="normal">Sudan Atlas without variants</text>
+<rect x="200.0" y="232" width="201.5" height="18" rx="2" fill="#257de0"/>
+<text x="300.7" y="245.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">72</text>
+<rect x="403.5" y="232" width="54.5" height="18" rx="2" fill="#d4d4d4"/>
+<text x="430.7" y="245.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">20</text>
+<rect x="490.0" y="232" width="140.9" height="18" rx="2" fill="#257de0"/>
+<text x="560.4" y="245.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">50</text>
+<rect x="632.9" y="232" width="15.1" height="18" rx="2" fill="#f47230"/>
+<text x="640.4" y="245.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">6</text>
+<text x="190.0" y="279.0" font-size="10.5" fill="#1a1a1a" text-anchor="end" font-weight="bold" font-style="normal">Sudan Atlas</text>
+<rect x="200.0" y="266" width="232.6" height="18" rx="2" fill="#257de0"/>
+<text x="316.3" y="279.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">83</text>
+<rect x="434.6" y="266" width="20.6" height="18" rx="2" fill="#d4d4d4"/>
+<text x="444.9" y="279.0" font-size="9.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal">8</text>
+<rect x="457.2" y="266" width="1.0" height="18" rx="2" fill="#f47230"/>
+<rect x="490.0" y="266" width="132.3" height="18" rx="2" fill="#257de0"/>
+<text x="556.1" y="279.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">47</text>
+<rect x="624.3" y="266" width="23.7" height="18" rx="2" fill="#f47230"/>
+<text x="636.1" y="279.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal">9</text>
+<text x="10.0" y="338.0" font-size="9.5" fill="#8a8a8a" text-anchor="start" font-weight="normal" font-style="normal">Independent test, with state hints; counts of names. For a name that should match nothing, the right outcome</text>
+<text x="10.0" y="352.0" font-size="9.5" fill="#8a8a8a" text-anchor="start" font-weight="normal" font-style="normal">is no code. A wrong code is a wrong place, or any code for a name that should match nothing.</text>
+</svg>

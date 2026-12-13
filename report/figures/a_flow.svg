@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How a name is matched</title>
+<desc id="d">Flowchart: normalise, limit candidates, look up official names and variants, otherwise score with the combined similarity, then return a code only if the best score is at least 0.82 and leads by 0.05.</desc>
+<rect width="640" height="560" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#5a5a5a"/></marker></defs>
+<rect x="100.0" y="20" width="300" height="48" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="36.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">A name, with an optional state and level</text>
+<text x="250.0" y="51.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">“El Hasaheesa”, state “Al Gezira”, level 2</text>
+<rect x="100.0" y="96" width="300" height="44" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="110.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">1  Normalise into keys</text>
+<text x="250.0" y="125.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">“hasahesa”</text>
+<rect x="100.0" y="168" width="300" height="44" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="182.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">2  Keep candidates of that level and state</text>
+<text x="250.0" y="197.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">the 8 localities of Aj Jazirah</text>
+<rect x="100.0" y="240" width="300" height="44" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="254.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">3  Look up the keys</text>
+<text x="250.0" y="269.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">official names and 1,180 variant spellings</text>
+<rect x="100.0" y="330" width="300" height="44" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="344.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">4  Otherwise, score every candidate</text>
+<text x="250.0" y="359.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">Al Hasahisa 0.90; next best 0.56</text>
+<rect x="100.0" y="420" width="300" height="52" rx="6" fill="#f4f7f5" stroke="#9bb5aa" stroke-width="1.2"/>
+<text x="250.0" y="438.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">5  Is the best score ≥ 0.82</text>
+<text x="250.0" y="453.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">and ahead of the next by ≥ 0.05?</text>
+<path d="M250,68 L250,94" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M250,140 L250,166" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M250,212 L250,238" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M250,284 L250,328" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M250,374 L250,418" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M400.0,262 L440.0,262 L440.0,446 L402.0,446" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<text x="446.0" y="300.0" font-size="10" fill="#5a5a5a" text-anchor="start" font-weight="normal" font-style="normal">found:</text>
+<text x="446.0" y="314.0" font-size="10" fill="#5a5a5a" text-anchor="start" font-weight="normal" font-style="normal">official 1.0,</text>
+<text x="446.0" y="328.0" font-size="10" fill="#5a5a5a" text-anchor="start" font-weight="normal" font-style="normal">variant 0.98</text>
+<text x="258.0" y="312.0" font-size="10" fill="#5a5a5a" text-anchor="start" font-weight="normal" font-style="normal">not found</text>
+<path d="M190,472 L190,498" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<text x="184.0" y="490.0" font-size="10" fill="#5a5a5a" text-anchor="end" font-weight="normal" font-style="normal">yes</text>
+<rect x="60.0" y="500" width="200" height="44" rx="6" fill="#eaf2fc" stroke="#257de0" stroke-width="1.2"/>
+<text x="160.0" y="514.7" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">Return the P-code</text>
+<text x="160.0" y="529.3" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">SD15034  Al Hasahisa</text>
+<path d="M310,472 L310,498" stroke="#5a5a5a" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<text x="316.0" y="490.0" font-size="10" fill="#5a5a5a" text-anchor="start" font-weight="normal" font-style="normal">no</text>
+<rect x="280" y="500" width="250" height="44" rx="6" fill="#fdf0e9" stroke="#f47230" stroke-width="1.2"/>
+<text x="405.0" y="515.1" font-size="10.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" font-style="normal" dominant-baseline="middle">Return no code: “ambiguous” or “none”</text>
+<text x="405.0" y="528.9" font-size="10.5" fill="#1a1a1a" text-anchor="middle" font-weight="normal" font-style="normal" dominant-baseline="middle">with the 3 best candidates to choose from</text>
+</svg>
