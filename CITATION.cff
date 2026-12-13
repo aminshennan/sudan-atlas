@@ -12,6 +12,7 @@ abstract: >-
 authors:
   - family-names: Shennan
     given-names: Amin
+    orcid: "https://orcid.org/0009-0002-7561-1343"
     website: "https://aminshennan.com"
 doi: 10.5281/zenodo.24191931
 identifiers:
