@@ -10,6 +10,7 @@
   "notes": "Code: MIT. Boundaries: CC BY 3.0 IGO, derived from OCHA COD-AB Sudan v03. Sudan Atlas's own data (spellings, matching rules, test cases): CC BY 4.0. OpenStreetMap spellings: ODbL 1.0. See LICENSE-DATA and docs/SOURCES.md.",
   "related_identifiers": [
     { "identifier": "https://atlas-sudan.vercel.app", "relation": "isDocumentedBy", "resource_type": "other" },
-    { "identifier": "https://atlas-sudan.vercel.app/docs/", "relation": "isDocumentedBy", "resource_type": "publication-softwaredocumentation" }
+    { "identifier": "https://atlas-sudan.vercel.app/docs/", "relation": "isDocumentedBy", "resource_type": "publication-softwaredocumentation" },
+    { "identifier": "10.5281/zenodo.25150804", "relation": "isDocumentedBy", "resource_type": "publication-report", "scheme": "doi" }
   ]
 }

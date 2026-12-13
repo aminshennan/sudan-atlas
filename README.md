@@ -90,6 +90,10 @@ If you use Sudan Atlas in a report, paper or product, please cite it:
 
 Each GitHub release is archived on [Zenodo](https://doi.org/10.5281/zenodo.24191931); the "Cite this repository" button on GitHub gives the citation in APA and BibTeX, from [`CITATION.cff`](CITATION.cff). Please also credit the boundary source: "OCHA (COD-AB Sudan), via HDX".
 
+The matcher and its evaluation are described in a technical report:
+
+> Shennan, A. (2026). *Matching messy Sudanese place names to official codes: the Sudan Atlas matcher and its evaluation* (Technical report, version 1). Zenodo. https://doi.org/10.5281/zenodo.25150804
+
 ## Help improve it
 
 Found a spelling the matcher misses, or a name that should match differently? [Open an issue](https://github.com/aminshennan/sudan-atlas/issues/new) with the name as written and the place it refers to. Every new spelling is reviewed before it is added.

@@ -27,4 +27,4 @@ The report is licensed under CC BY 4.0. Its numbers come from `docs/MATCHER_EVAL
 | Related works | *Is supplemented by* the toolkit DOI, 10.5281/zenodo.24191931 (software) |
 | Version | 1 |
 
-Reserve the DOI before publishing, put it on the title page, rebuild, and upload that PDF.
+The report's DOI is [10.5281/zenodo.25150804](https://doi.org/10.5281/zenodo.25150804); it is on the title page. For a new version, use "New version" on that Zenodo record, update the date and version line in `report.md`, rebuild, and upload the new PDF.
