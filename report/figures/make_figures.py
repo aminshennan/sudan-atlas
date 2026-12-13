@@ -162,7 +162,7 @@ def fig_a():
 # B. Finding versus being wrong ----------------------------------------------------------------------
 
 def fig_b():
-    W, H = 680, 440
+    W, H = 680, 424
     L, R, T, B = 60, 660, 34, 380
     xmax = 12
     sx = lambda v: L + (R - L) * v / xmax
@@ -187,8 +187,8 @@ def fig_b():
         b.append(f'<line x1="{sx(x):.1f}" x2="{sx(x):.1f}" y1="{sy(lo):.1f}" y2="{sy(hi):.1f}" '
                  f'stroke="{RIGHT_MARK if atlas else LIGHT}" stroke-width="3" stroke-linecap="round" opacity="0.35"/>')
     labels = {  # (dx, dy, anchor) for the name; the values go on the line below it
-        "Normalised name or reviewed variant": (12, 4, "start"),
-        "General-purpose fuzzy matching (WRatio, cut-off 90)": (12, 4, "start"),
+        "Normalised name or reviewed variant": (12, -4, "start"),
+        "General-purpose fuzzy matching (WRatio, cut-off 90)": (12, 8, "start"),
         "General-purpose fuzzy matching (WRatio, looser cut-off 70)": (-12, 22, "end"),
         "Sudan Atlas without variant spellings": (-12, 4, "end"),
         "Sudan Atlas (as released)": (-14, 4, "end"),
@@ -206,8 +206,8 @@ def fig_b():
                       SIGNAL if atlas else MUTED, anchor))
     # The two lookups sit almost on top of each other: label them together.
     (x1, y1, _), (x2, y2, _) = pts["Exact official name"], pts["Normalised official name"]
-    b.append(t(sx(x2) + 12, sy((y1 + y2) / 2) + 8, "Exact or normalised official name", 11.5, GRAPHITE_3))
-    b.append(mono(sx(x2) + 12, sy((y1 + y2) / 2) + 23, f"{y1:.0f}–{y2:.0f}% right · 0–{x2:.1f}% wrong", 10, MUTED))
+    b.append(t(sx(x2) + 12, sy((y1 + y2) / 2) + 14, "Exact or normalised official name", 11.5, GRAPHITE_3))
+    b.append(mono(sx(x2) + 12, sy((y1 + y2) / 2) + 29, f"{y1:.0f}–{y2:.0f}% right · 0–{x2:.1f}% wrong", 10, MUTED))
 
     # The message: answering about as often, Sudan Atlas is right more often and wrong less often.
     fx, fy, fr = pts["General-purpose fuzzy matching (WRatio, looser cut-off 70)"]
@@ -219,7 +219,6 @@ def fig_b():
                               f"Sudan Atlas gets {ar['right'] - fr['right']} more right",
                               f"and {fr['wrong'] - ar['wrong']} fewer wrong than fuzzy matching at 70."]):
         b.append(t(mx, my + 16 * k, line, 11.5, SIGNAL, "end", 600))
-    b.append(t(0, H - 4, "Independent test, state given. Vertical bars: 95 % intervals for right first time.", 10, LIGHT))
     return svg("b", W, H, b, "Finding the right place against giving wrong codes",
                "Each method on the independent test, by right first time and wrong codes. Lookups find 30 to 49 % with "
                "0 to 2 % wrong. Sudan Atlas finds 90 % with 6.8 % wrong; loose fuzzy matching, answering about as often, "
@@ -272,7 +271,7 @@ def fig_c():
 # D. What happens to every name ---------------------------------------------------------------------
 
 def fig_d():
-    W, H = 680, 372
+    W, H = 680, 334
     label_w, T, row, bar_h = 170, 76, 36, 20
     p1x, p1w = label_w + 14, 270
     p2x, p2w = p1x + p1w + 26, 160
@@ -304,8 +303,6 @@ def fig_d():
                     b.append(mono(x + (sw - 2) / 2, y + bar_h / 2 + 4, str(k), 10,
                                   GRAPHITE if color == NODATA else WHITE, "middle", 600))
                 x += sw
-    b.append(t(0, H - 22, "Independent test, state given; counts of names. For a name that should match nothing, the right", 10, LIGHT))
-    b.append(t(0, H - 8, "answer is no code. A wrong code is a wrong place, or any code for a name that should match nothing.", 10, LIGHT))
     return svg("d", W, H, b, "What each method does with every name",
                "For each method on the independent test: of the 92 names that should match, how many it gets right, "
                "leaves without a code or sends to a wrong place; of the 56 that should match nothing, how many it "

@@ -166,11 +166,13 @@ Four points stand out.
 
 ![**Figure 2.** Right place first time as each part of the matcher is added, with state hints. Each step adds one part to the step before; the last is the released matcher.](figures/c_parts.svg)
 
-**A general-purpose fuzzy matcher must choose between finding and being right.** At the cut-off chosen by the same rule as the matcher's threshold, WRatio found 41.3 %; loosened to 70, it found 75.0 % but gave 14 wrong codes (9.5 %), and 21 (14.2 %) without hints. At a similar number of answers (83 against 93), Sudan Atlas was right 14 more times with 4 fewer wrong codes.
+**A general-purpose fuzzy matcher must choose between finding and being right.** At the cut-off chosen by the same rule as the matcher's threshold, WRatio found 41.3 %; loosened to 70, it found 75.0 % but gave 14 wrong codes (9.5 %), and 21 (14.2 %) without hints. At a similar number of answers (83 against 93), Sudan Atlas was right 14 more times with 4 fewer wrong codes (Figure 3).
 
-**The gain is not free.** On the independent test, Sudan Atlas gave more wrong codes (6.8 %) than the lookup methods (at most 2.0 %), and its answers were right 89.2 % of the time, against 93.8–100 % for the methods that answer less often (Figure 3). On the first set, where its threshold was chosen, it made no wrong matches at all.
+![**Figure 3.** Finding the right place against giving wrong codes: every method on the independent test, with state hints. Vertical bars are 95 % intervals for right first time.](figures/b_tradeoff.svg)
 
-![**Figure 3.** What each method does with every name in the independent test, with state hints. Left: the 92 names that should match a state or locality. Right: the 56 that should match nothing, for which no code is the right answer.](figures/d_outcomes.svg)
+**The gain is not free.** On the independent test, Sudan Atlas gave more wrong codes (6.8 %) than the lookup methods (at most 2.0 %), and its answers were right 89.2 % of the time, against 93.8–100 % for the methods that answer less often (Figure 4). On the first set, where its threshold was chosen, it made no wrong matches at all.
+
+![**Figure 4.** What each method does with every name in the independent test, with state hints. Left: the 92 names that should match a state or locality. Right: the 56 that should match nothing, for which no code is the right answer. A wrong code is a wrong place, or any code for a name that should match nothing.](figures/d_outcomes.svg)
 
 # 6. Failure analysis
 
@@ -219,7 +221,7 @@ The protocol kept the close-spelling step only if it gave at least three right l
 
 # 9. Availability
 
-The toolkit is released under the MIT licence and archived on Zenodo [12]; this report describes package version 0.1.5. It is available from PyPI and npm as `sudan-atlas`, and its source, data and test sets are at `github.com/aminshennan/sudan-atlas`. The boundaries and official names follow COD-AB Sudan (CC BY 3.0 IGO) [2]; the gazetteer's variant spellings are CC BY 4.0, and its OpenStreetMap town names ODbL (© OpenStreetMap contributors). The test sets list, for every name, its dataset, file and column on HDX and the reason for its answer (`data/tests/match_cases.csv`, `data/tests/holdout_cases.csv`). Every number in Tables 3–6 and Figures 2 and 3 is produced by the toolkit's pipeline (`python -m pipeline evaluate`, `holdout` and `compare`), whose reports are in `docs/`. The village-matching code and its test (Section 7) are not part of the released toolkit; their results are reported here for completeness.
+The toolkit is released under the MIT licence and archived on Zenodo [12]; this report describes package version 0.1.5. It is available from PyPI and npm as `sudan-atlas`, and its source, data and test sets are at `github.com/aminshennan/sudan-atlas`. The boundaries and official names follow COD-AB Sudan (CC BY 3.0 IGO) [2]; the gazetteer's variant spellings are CC BY 4.0, and its OpenStreetMap town names ODbL (© OpenStreetMap contributors). The test sets list, for every name, its dataset, file and column on HDX and the reason for its answer (`data/tests/match_cases.csv`, `data/tests/holdout_cases.csv`). Every number in Tables 3–6 and Figures 2–4 is produced by the toolkit's pipeline (`python -m pipeline evaluate`, `holdout` and `compare`), whose reports are in `docs/`. The village-matching code and its test (Section 7) are not part of the released toolkit; their results are reported here for completeness.
 
 # Use of AI tools
 
