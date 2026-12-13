@@ -53,7 +53,7 @@ The rules turn a name into one or more keys. Arabic letter forms are unified (fo
 
 # 3. The matcher
 
-A call names the place, and optionally its level and its state: `match("El Hasaheesa", state_hint="Al Gezira", level=2)`. The matcher:
+A call names the place, and optionally its level and its state: `match("El Hasaheesa", state_hint="Al Gezira", level=2)`. The matcher (Figure 1):
 
 1. **normalises** the name into keys (Section 2.3);
 2. **limits** the candidates: a level keeps only states or only localities, and a state hint (a P-code or a state name in any spelling, itself resolved by the matcher) keeps only that state and its localities;
@@ -68,6 +68,8 @@ The combined similarity is the largest of five views of two keys, each between 0
 - the same with spaces removed (*Um Ruwaba* and *Umm Rawaba*, *Abu Zabad* and *Abuzabad*);
 - 0.9 times the similarity of their consonant skeletons, for vowels written differently or not at all (*Qallabat* and *Galabat*);
 - 0.9 when every word of the shorter key appears in the longer (*Um Dam* and *Um Dam Haj Ahmed*), and 0.81 when this holds for their skeletons (*Khashm Ghirba* in *Reifi Khashm Elgirba*), with a minimum length so that short words do not match on their own.
+
+![**Figure 1.** How a name is matched, with a real example. A name that fits two places equally well, such as *Gallabat*, gets no code: the user chooses.](figures/a_flow.svg)
 
 A key may also match a part of the name, such as *Bahri* in *Khartoum North (Bahri)*, at a small penalty (×0.97) so that a match on the whole name ranks first.
 
@@ -160,29 +162,21 @@ Four points stand out.
 
 **Lookup alone finds about half.** Exact official names found under a third of the independent names and normalised names with the reviewed variants under half (48.9 %), almost without error. These methods are safe but leave most of the hard names unmatched. (Exact matching does slightly better *without* the hint, because three names in the independent test carry a wrong state in their source data; Section 6.)
 
-**Each part of the matcher adds a large step.** Adding the combined similarity to normalisation, without variants, raised right-first-time on the independent test from 31.5 % to 78.3 %; adding the variants raised it again to 90.2 %. On the first set the steps are 17.8 %, 77.9 % and 94.9 %. Neither part alone comes close to both together.
+**Each part of the matcher adds a large step.** Adding the combined similarity to normalisation, without variants, raised right-first-time on the independent test from 31.5 % to 78.3 %; adding the variants raised it again to 90.2 %. On the first set the steps are 17.8 %, 77.9 % and 94.9 %. Neither part alone comes close to both together (Figure 2).
+
+![**Figure 2.** Right place first time as each part of the matcher is added, with state hints. Each step adds one part to the step before; the last is the released matcher.](figures/c_parts.svg)
 
 **A general-purpose fuzzy matcher must choose between finding and being right.** At the cut-off chosen by the same rule as the matcher's threshold, WRatio found 41.3 %; loosened to 70, it found 75.0 % but gave 14 wrong codes (9.5 %), and 21 (14.2 %) without hints. At a similar number of answers (83 against 93), Sudan Atlas was right 14 more times with 4 fewer wrong codes.
 
-**The gain is not free.** On the independent test, Sudan Atlas gave more wrong codes (6.8 %) than the lookup methods (at most 2.0 %), and its answers were right 89.2 % of the time, against 93.8–100 % for the methods that answer less often (Table 6). On the first set, where its threshold was chosen, it made no wrong matches at all.
+**The gain is not free.** On the independent test, Sudan Atlas gave more wrong codes (6.8 %) than the lookup methods (at most 2.0 %), and its answers were right 89.2 % of the time, against 93.8–100 % for the methods that answer less often (Figure 3). On the first set, where its threshold was chosen, it made no wrong matches at all.
 
-: Table 6. When each method answers: independent test, with state hints.
-
-| Method | Answered | Right, of the answers | Wrong place | Code for a name that should match nothing |
-| --- | --- | --- | --- | --- |
-| Exact official name | 28 | 100.0 % | 0 | 0 |
-| Normalised official name | 31 | 93.5 % | 0 | 2 |
-| Normalised name or variant | 48 | 93.8 % | 0 | 3 |
-| Fuzzy matching, cut-off 90 | 40 | 95.0 % | 0 | 2 |
-| Fuzzy matching, cut-off 70 | 83 | 83.1 % | 1 | 13 |
-| Sudan Atlas without variants | 78 | 92.3 % | 0 | 6 |
-| Sudan Atlas | 93 | 89.2 % | 1 | 9 |
+![**Figure 3.** What each method does with every name in the independent test, with state hints. Left: the 92 names that should match a state or locality. Right: the 56 that should match nothing, for which no code is the right answer.](figures/d_outcomes.svg)
 
 # 6. Failure analysis
 
-Every failure on both test sets is listed, with its cause, in the toolkit's evaluation reports [8, 11]. On the independent test with hints there were 18 (Table 7).
+Every failure on both test sets is listed, with its cause, in the toolkit's evaluation reports [8, 11]. On the independent test with hints there were 18 (Table 6).
 
-: Table 7. Failures on the independent test, with state hints.
+: Table 6. Failures on the independent test, with state hints.
 
 | Kind | Names | Examples |
 | --- | --- | --- |
@@ -203,7 +197,7 @@ Many datasets give a village, not a locality, and a natural extension is to matc
 
 The extension added a gazetteer of villages compiled from public sources (among them GeoNames, OCHA's settlement and camp lists, OpenStreetMap, Overture Maps and Wikidata) and two ways to use it: exact village names, and, with a state hint, close spellings of village names within that state (threshold 0.80, margin 0.10). It was tested under a protocol written on 22 November 2026, before any test case was built, with the matcher and data frozen by hash. The test drew 800 village and site names with coordinates from three HDX datasets that were not sources of the village data; the right answer for each was the locality containing its point.
 
-: Table 8. Village matching: 800 names, right locality given its point.
+: Table 7. Village matching: 800 names, right locality given its point.
 
 | Setting | Right locality | Wrong locality | Asked | Not found |
 | --- | --- | --- | --- | --- |
@@ -225,7 +219,7 @@ The protocol kept the close-spelling step only if it gave at least three right l
 
 # 9. Availability
 
-The toolkit is released under the MIT licence and archived on Zenodo [12]; this report describes package version 0.1.5. It is available from PyPI and npm as `sudan-atlas`, and its source, data and test sets are at `github.com/aminshennan/sudan-atlas`. The boundaries and official names follow COD-AB Sudan (CC BY 3.0 IGO) [2]; the gazetteer's variant spellings are CC BY 4.0, and its OpenStreetMap town names ODbL (© OpenStreetMap contributors). The test sets list, for every name, its dataset, file and column on HDX and the reason for its answer (`data/tests/match_cases.csv`, `data/tests/holdout_cases.csv`). Every figure in Tables 3–7 is produced by the toolkit's pipeline (`python -m pipeline evaluate`, `holdout` and `compare`), whose reports are in `docs/`. The village-matching code and its test (Section 7) are not part of the released toolkit; their results are reported here for completeness.
+The toolkit is released under the MIT licence and archived on Zenodo [12]; this report describes package version 0.1.5. It is available from PyPI and npm as `sudan-atlas`, and its source, data and test sets are at `github.com/aminshennan/sudan-atlas`. The boundaries and official names follow COD-AB Sudan (CC BY 3.0 IGO) [2]; the gazetteer's variant spellings are CC BY 4.0, and its OpenStreetMap town names ODbL (© OpenStreetMap contributors). The test sets list, for every name, its dataset, file and column on HDX and the reason for its answer (`data/tests/match_cases.csv`, `data/tests/holdout_cases.csv`). Every number in Tables 3–6 and Figures 2 and 3 is produced by the toolkit's pipeline (`python -m pipeline evaluate`, `holdout` and `compare`), whose reports are in `docs/`. The village-matching code and its test (Section 7) are not part of the released toolkit; their results are reported here for completeness.
 
 # Use of AI tools
 
