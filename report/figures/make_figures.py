@@ -44,14 +44,6 @@ def _font_css() -> str:
 FONT_CSS = _font_css()
 
 
-def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
-    p = k / n
-    d = 1 + z * z / n
-    c = (p + z * z / (2 * n)) / d
-    h = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
-    return max(0.0, c - h), min(1.0, c + h)
-
-
 def result(test_set: str, method_prefix: str, hint: bool = True) -> dict:
     for r in COMPARISON["results"]:
         if r["test_set"] == test_set and r["state_hint"] == hint and r["method"].startswith(method_prefix):
@@ -126,7 +118,7 @@ def fig_a():
     ]
     rail_x, top, gap = 34, 108, 64
     last = top + gap * (len(steps) - 1)
-    b.append(f'<line x1="{rail_x}" x2="{rail_x}" y1="{top - 30}" y2="{last + 64}" stroke="{MIST}" stroke-width="2"/>')
+    b.append(f'<line x1="{rail_x}" x2="{rail_x}" y1="{top - 30}" y2="{last + 64 + 28}" stroke="{MIST}" stroke-width="2"/>')
     for i, (num, name, line1, line2, example) in enumerate(steps):
         y = top + i * gap
         b.append(f'<circle cx="{rail_x}" cy="{y - 4}" r="11" fill="{WHITE}" stroke="{SIGNAL}" stroke-width="1.5"/>')
@@ -181,14 +173,21 @@ def fig_b():
     for m in ORDER:
         r = result("independent", m)
         pts[m] = (100 * r["wrong"] / r["names"], 100 * r["right"] / r["should_match"], r)
-    for m, (x, y, r) in pts.items():
-        atlas = m == "Sudan Atlas (as released)"
-        lo, hi = (100 * v for v in wilson(r["right"], r["should_match"]))
-        b.append(f'<line x1="{sx(x):.1f}" x2="{sx(x):.1f}" y1="{sy(lo):.1f}" y2="{sy(hi):.1f}" '
-                 f'stroke="{RIGHT_MARK if atlas else LIGHT}" stroke-width="3" stroke-linecap="round" opacity="0.35"/>')
+    fx, fy, fr = pts["General-purpose fuzzy matching (WRatio, looser cut-off 70)"]
+    ax, ay, ar = pts["Sudan Atlas (as released)"]
+
+    # The comparison the chart is about, drawn first so the points sit on top: from the edge of one
+    # marker to the edge of the other.
+    x0, y0, x1, y1 = sx(fx), sy(fy), sx(ax), sy(ay)
+    d = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
+    ux, uy = (x1 - x0) / d, (y1 - y0) / d
+    b.append(f'<path d="M{x0 + 8 * ux:.1f},{y0 + 8 * uy:.1f} L{x1 - 10 * ux:.1f},{y1 - 10 * uy:.1f}" stroke="{SIGNAL}" '
+             f'stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>')
+
     labels = {  # (dx, dy, anchor) for the name; the values go on the line below it
+        "Normalised official name": (12, 4, "start"),
         "Normalised name or reviewed variant": (12, -4, "start"),
-        "General-purpose fuzzy matching (WRatio, cut-off 90)": (12, 8, "start"),
+        "General-purpose fuzzy matching (WRatio, cut-off 90)": (12, 4, "start"),
         "General-purpose fuzzy matching (WRatio, looser cut-off 70)": (-12, 22, "end"),
         "Sudan Atlas without variant spellings": (-12, 4, "end"),
         "Sudan Atlas (as released)": (-14, 4, "end"),
@@ -197,28 +196,20 @@ def fig_b():
         atlas = m == "Sudan Atlas (as released)"
         b.append(f'<circle cx="{sx(x):.1f}" cy="{sy(y):.1f}" r="{7 if atlas else 5}" '
                  f'fill="{RIGHT_MARK if atlas else GRAPHITE_3}" stroke="{WHITE}" stroke-width="2"/>')
-        if m not in labels:
-            continue
-        dx, dy, anchor = labels[m]
-        b.append(t(sx(x) + dx, sy(y) + dy, SHORT[m], 12.5 if atlas else 11.5, GRAPHITE if atlas else GRAPHITE_3, anchor,
-                   600 if atlas else 400))
-        b.append(mono(sx(x) + dx, sy(y) + dy + 15, f"{y:.0f}% right · {x:.1f}% wrong", 10,
-                      SIGNAL if atlas else MUTED, anchor))
-    # The two lookups sit almost on top of each other: label them together.
-    (x1, y1, _), (x2, y2, _) = pts["Exact official name"], pts["Normalised official name"]
-    b.append(t(sx(x2) + 12, sy((y1 + y2) / 2) + 14, "Exact or normalised official name", 11.5, GRAPHITE_3))
-    b.append(mono(sx(x2) + 12, sy((y1 + y2) / 2) + 29, f"{y1:.0f}–{y2:.0f}% right · 0–{x2:.1f}% wrong", 10, MUTED))
+        if m in labels:
+            dx, dy, anchor = labels[m]
+            lx, ly = sx(x) + dx, sy(y) + dy
+        else:  # exact official name: at 0 % wrong, labelled below its point with a short leader
+            b.append(f'<path d="M{sx(x):.1f},{sy(y) + 8:.1f} L{sx(x):.1f},{sy(y) + 30:.1f} L{sx(x) + 6:.1f},{sy(y) + 30:.1f}" '
+                     f'stroke="{LIGHT}" fill="none"/>')
+            anchor, lx, ly = "start", sx(x) + 10, sy(y) + 34
+        b.append(t(lx, ly, SHORT[m], 12.5 if atlas else 11.5, GRAPHITE if atlas else GRAPHITE_3, anchor, 600 if atlas else 400))
+        b.append(mono(lx, ly + 15, f"{y:.0f}% right · {x:.1f}% wrong", 10, SIGNAL if atlas else MUTED, anchor))
 
-    # The message: answering about as often, Sudan Atlas is right more often and wrong less often.
-    fx, fy, fr = pts["General-purpose fuzzy matching (WRatio, looser cut-off 70)"]
-    ax, ay, ar = pts["Sudan Atlas (as released)"]
-    b.append(f'<path d="M{sx(fx):.1f},{sy(fy) - 8:.1f} L{sx(ax) + 6:.1f},{sy(ay) + 8:.1f}" stroke="{SIGNAL}" '
-             f'stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>')
-    mx, my = R, sy(52)
-    for k, line in enumerate([f"Answering about as often ({fr['answered']} vs {ar['answered']} names),",
-                              f"Sudan Atlas gets {ar['right'] - fr['right']} more right",
-                              f"and {fr['wrong'] - ar['wrong']} fewer wrong than fuzzy matching at 70."]):
-        b.append(t(mx, my + 16 * k, line, 11.5, SIGNAL, "end", 600))
+    for k, line in enumerate(["Against fuzzy matching at 70, which answers",
+                              f"about as often ({fr['answered']} vs {ar['answered']} names), Sudan Atlas",
+                              f"gets {ar['right'] - fr['right']} more right and {fr['wrong'] - ar['wrong']} fewer wrong."]):
+        b.append(t(R, sy(58) + 16 * k, line, 11.5, SIGNAL, "end", 600))
     return svg("b", W, H, b, "Finding the right place against giving wrong matches",
                "Each method on the independent test, by right first time and wrong matches. Lookups find 30 to 49 % with "
                "0 to 2 % wrong. Sudan Atlas finds 90 % with 6.8 % wrong; loose fuzzy matching, answering about as often, "

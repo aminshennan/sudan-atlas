@@ -23,21 +23,20 @@
 <line x1="60" x2="660" y1="380" y2="380" stroke="#a1a1aa"/>
 <text x="660.0" y="420.0" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52525b" text-anchor="end" font-weight="400">Wrong matches, share of all 148 names →</text>
 <text x="10.0" y="14.0" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52525b" text-anchor="start" font-weight="400">↑ Right place first time, share of the 92 names that should match</text>
-<line x1="60.0" x2="60.0" y1="304.0" y2="240.0" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="127.6" x2="127.6" y1="300.7" y2="236.1" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="161.4" x2="161.4" y1="245.2" y2="176.0" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="127.6" x2="127.6" y1="270.0" y2="201.8" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="533.0" x2="533.0" y1="154.2" y2="93.8" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="262.7" x2="262.7" y1="142.0" y2="84.3" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
-<line x1="397.8" x2="397.8" y1="94.7" y2="52.1" stroke="#00826a" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<path d="M525.5,117.6 L407.2,71.5" stroke="#0e7c66" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
 <circle cx="60.0" cy="274.7" r="5" fill="#3f3f46" stroke="#ffffff" stroke-width="2"/>
+<path d="M60.0,282.7 L60.0,304.7 L66.0,304.7" stroke="#a1a1aa" fill="none"/>
+<text x="70.0" y="308.7" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Exact official name</text>
+<text x="70.0" y="323.7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">30% right · 0.0% wrong</text>
 <circle cx="127.6" cy="270.9" r="5" fill="#3f3f46" stroke="#ffffff" stroke-width="2"/>
+<text x="139.6" y="274.9" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Normalised official name</text>
+<text x="139.6" y="289.9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">32% right · 1.4% wrong</text>
 <circle cx="161.4" cy="210.8" r="5" fill="#3f3f46" stroke="#ffffff" stroke-width="2"/>
 <text x="173.4" y="206.8" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Normalised name or variant</text>
 <text x="173.4" y="221.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">49% right · 2.0% wrong</text>
 <circle cx="127.6" cy="237.1" r="5" fill="#3f3f46" stroke="#ffffff" stroke-width="2"/>
-<text x="139.6" y="245.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Fuzzy matching, cut-off 90</text>
-<text x="139.6" y="260.1" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">41% right · 1.4% wrong</text>
+<text x="139.6" y="241.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Fuzzy matching, cut-off 90</text>
+<text x="139.6" y="256.1" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">41% right · 1.4% wrong</text>
 <circle cx="533.0" cy="120.5" r="5" fill="#3f3f46" stroke="#ffffff" stroke-width="2"/>
 <text x="521.0" y="142.5" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="end" font-weight="400">Fuzzy matching, cut-off 70</text>
 <text x="521.0" y="157.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="end" font-weight="400">75% right · 9.5% wrong</text>
@@ -47,10 +46,7 @@
 <circle cx="397.8" cy="67.8" r="7" fill="#00826a" stroke="#ffffff" stroke-width="2"/>
 <text x="383.8" y="71.8" font-family="Inter, system-ui, sans-serif" font-size="12.5" fill="#18181b" text-anchor="end" font-weight="600">Sudan Atlas</text>
 <text x="383.8" y="86.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0e7c66" text-anchor="end" font-weight="400">90% right · 6.8% wrong</text>
-<text x="139.6" y="286.8" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#3f3f46" text-anchor="start" font-weight="400">Exact or normalised official name</text>
-<text x="139.6" y="301.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525b" text-anchor="start" font-weight="400">30–32% right · 0–1.4% wrong</text>
-<path d="M533.0,112.5 L403.8,75.8" stroke="#0e7c66" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
-<text x="660.0" y="200.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">Answering about as often (83 vs 93 names),</text>
-<text x="660.0" y="216.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">Sudan Atlas gets 14 more right</text>
-<text x="660.0" y="232.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">and 4 fewer wrong than fuzzy matching at 70.</text>
+<text x="660.0" y="179.3" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">Against fuzzy matching at 70, which answers</text>
+<text x="660.0" y="195.3" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">about as often (83 vs 93 names), Sudan Atlas</text>
+<text x="660.0" y="211.3" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#0e7c66" text-anchor="end" font-weight="600">gets 14 more right and 4 fewer wrong.</text>
 </svg>

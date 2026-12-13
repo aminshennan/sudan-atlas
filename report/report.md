@@ -168,7 +168,7 @@ Four points stand out.
 
 **A general-purpose fuzzy matcher must choose between finding and being right.** At the cut-off chosen by the same rule as the matcher's threshold, WRatio found 41.3 %; loosened to 70, it found 75.0 % but gave 14 wrong matches (9.5 %), and 21 (14.2 %) without hints. At a similar number of answers (83 against 93), Sudan Atlas was right 14 more times with 4 fewer wrong matches (Figure 3).
 
-![**Figure 3.** Finding the right place against giving wrong matches: every method on the independent test, with state hints. Vertical bars are 95 % intervals for right first time.](figures/b_tradeoff.svg)
+![**Figure 3.** Finding the right place against giving wrong matches: every method on the independent test, with state hints. Table 4 gives each value with its 95 % interval.](figures/b_tradeoff.svg)
 
 **The gain is not free.** On the independent test, Sudan Atlas gave more wrong matches (6.8 %) than the lookup methods (at most 2.0 %), and its answers were right 89.2 % of the time, against 93.8–100 % for the methods that answer less often (Figure 4). On the first set, where its threshold was chosen, it made no wrong matches at all.
 
