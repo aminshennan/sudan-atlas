@@ -34,6 +34,18 @@ Each cell gives the share, its 95 % confidence interval (Wilson) and the count.
 | Sudan Atlas without variant spellings | 78.3% (69–85), 72 | 4.1% (2–9), 6 | 78.3% (69–85), 72 | 5.4% (3–10), 8 |
 | Sudan Atlas (as released) | 90.2% (82–95), 83 | 6.8% (4–12), 10 | 91.3% (84–96), 84 | 9.5% (6–15), 14 |
 
+When a method answers (independent test, with state hints): how many names it answered, how many of those answers were right, and what the wrong ones were.
+
+| Method | Answered | Right, of the answers | Wrong place | Place given for a name that should match nothing |
+| --- | --- | --- | --- | --- |
+| Exact official name | 28 | 100.0% (28) | 0 | 0 |
+| Normalised official name | 31 | 93.5% (29) | 0 | 2 |
+| Normalised name or reviewed variant | 48 | 93.8% (45) | 0 | 3 |
+| General-purpose fuzzy matching (WRatio, cut-off 90) | 40 | 95.0% (38) | 0 | 2 |
+| General-purpose fuzzy matching (WRatio, looser cut-off 70) | 83 | 83.1% (69) | 1 | 13 |
+| Sudan Atlas without variant spellings | 78 | 92.3% (72) | 0 | 6 |
+| Sudan Atlas (as released) | 93 | 89.2% (83) | 1 | 9 |
+
 ## First test
 
 299 names from 8 HDX datasets. Sudan Atlas's threshold and the fuzzy cut-off were chosen on this set, so it flatters both (docs/MATCHER_EVALUATION.md). 253 of the 299 names should match; 46 should match nothing.
@@ -47,6 +59,18 @@ Each cell gives the share, its 95 % confidence interval (Wilson) and the count.
 | General-purpose fuzzy matching (WRatio, looser cut-off 70) | 70.0% (64–75), 177 | 4.0% (2–7), 12 | 54.5% (48–61), 138 | 12.7% (9–17), 38 |
 | Sudan Atlas without variant spellings | 77.9% (72–83), 197 | 0.3% (0–2), 1 | 69.2% (63–75), 175 | 1.3% (1–3), 4 |
 | Sudan Atlas (as released) | 94.9% (91–97), 240 | 0.0% (0–1), 0 | 85.0% (80–89), 215 | 2.3% (1–5), 7 |
+
+When a method answers (first test, with state hints): how many names it answered, how many of those answers were right, and what the wrong ones were.
+
+| Method | Answered | Right, of the answers | Wrong place | Place given for a name that should match nothing |
+| --- | --- | --- | --- | --- |
+| Exact official name | 18 | 100.0% (18) | 0 | 0 |
+| Normalised official name | 45 | 100.0% (45) | 0 | 0 |
+| Normalised name or reviewed variant | 139 | 100.0% (139) | 0 | 0 |
+| General-purpose fuzzy matching (WRatio, cut-off 90) | 69 | 97.1% (67) | 2 | 0 |
+| General-purpose fuzzy matching (WRatio, looser cut-off 70) | 189 | 93.7% (177) | 7 | 5 |
+| Sudan Atlas without variant spellings | 198 | 99.5% (197) | 1 | 0 |
+| Sudan Atlas (as released) | 240 | 100.0% (240) | 0 | 0 |
 
 ## Choosing the fuzzy cut-off (first test set, with state hints)
 

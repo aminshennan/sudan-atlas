@@ -9,7 +9,10 @@
    "should_match": 253,
    "right": 18,
    "wrong": 0,
-   "no_answer": 235
+   "no_answer": 235,
+   "answered": 18,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -19,7 +22,10 @@
    "should_match": 253,
    "right": 45,
    "wrong": 0,
-   "no_answer": 208
+   "no_answer": 208,
+   "answered": 45,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -29,7 +35,10 @@
    "should_match": 253,
    "right": 139,
    "wrong": 0,
-   "no_answer": 114
+   "no_answer": 114,
+   "answered": 139,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -39,7 +48,10 @@
    "should_match": 253,
    "right": 67,
    "wrong": 2,
-   "no_answer": 184
+   "no_answer": 184,
+   "answered": 69,
+   "wrong_place": 2,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -49,7 +61,10 @@
    "should_match": 253,
    "right": 177,
    "wrong": 12,
-   "no_answer": 69
+   "no_answer": 69,
+   "answered": 189,
+   "wrong_place": 7,
+   "matched_non_place": 5
   },
   {
    "test_set": "first",
@@ -59,7 +74,10 @@
    "should_match": 253,
    "right": 197,
    "wrong": 1,
-   "no_answer": 55
+   "no_answer": 55,
+   "answered": 198,
+   "wrong_place": 1,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -69,7 +87,10 @@
    "should_match": 253,
    "right": 240,
    "wrong": 0,
-   "no_answer": 13
+   "no_answer": 13,
+   "answered": 240,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -79,7 +100,10 @@
    "should_match": 253,
    "right": 18,
    "wrong": 0,
-   "no_answer": 235
+   "no_answer": 235,
+   "answered": 18,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -89,7 +113,10 @@
    "should_match": 253,
    "right": 43,
    "wrong": 0,
-   "no_answer": 210
+   "no_answer": 210,
+   "answered": 43,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -99,7 +126,10 @@
    "should_match": 253,
    "right": 124,
    "wrong": 0,
-   "no_answer": 129
+   "no_answer": 129,
+   "answered": 124,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -109,7 +139,10 @@
    "should_match": 253,
    "right": 53,
    "wrong": 6,
-   "no_answer": 194
+   "no_answer": 194,
+   "answered": 59,
+   "wrong_place": 6,
+   "matched_non_place": 0
   },
   {
    "test_set": "first",
@@ -119,7 +152,10 @@
    "should_match": 253,
    "right": 138,
    "wrong": 38,
-   "no_answer": 89
+   "no_answer": 89,
+   "answered": 176,
+   "wrong_place": 26,
+   "matched_non_place": 12
   },
   {
    "test_set": "first",
@@ -129,7 +165,10 @@
    "should_match": 253,
    "right": 175,
    "wrong": 4,
-   "no_answer": 77
+   "no_answer": 77,
+   "answered": 179,
+   "wrong_place": 1,
+   "matched_non_place": 3
   },
   {
    "test_set": "first",
@@ -139,7 +178,10 @@
    "should_match": 253,
    "right": 215,
    "wrong": 7,
-   "no_answer": 37
+   "no_answer": 37,
+   "answered": 222,
+   "wrong_place": 1,
+   "matched_non_place": 6
   },
   {
    "test_set": "independent",
@@ -149,7 +191,10 @@
    "should_match": 92,
    "right": 28,
    "wrong": 0,
-   "no_answer": 64
+   "no_answer": 64,
+   "answered": 28,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "independent",
@@ -159,7 +204,10 @@
    "should_match": 92,
    "right": 29,
    "wrong": 2,
-   "no_answer": 63
+   "no_answer": 63,
+   "answered": 31,
+   "wrong_place": 0,
+   "matched_non_place": 2
   },
   {
    "test_set": "independent",
@@ -169,7 +217,10 @@
    "should_match": 92,
    "right": 45,
    "wrong": 3,
-   "no_answer": 47
+   "no_answer": 47,
+   "answered": 48,
+   "wrong_place": 0,
+   "matched_non_place": 3
   },
   {
    "test_set": "independent",
@@ -179,7 +230,10 @@
    "should_match": 92,
    "right": 38,
    "wrong": 2,
-   "no_answer": 54
+   "no_answer": 54,
+   "answered": 40,
+   "wrong_place": 0,
+   "matched_non_place": 2
   },
   {
    "test_set": "independent",
@@ -189,7 +243,10 @@
    "should_match": 92,
    "right": 69,
    "wrong": 14,
-   "no_answer": 22
+   "no_answer": 22,
+   "answered": 83,
+   "wrong_place": 1,
+   "matched_non_place": 13
   },
   {
    "test_set": "independent",
@@ -199,7 +256,10 @@
    "should_match": 92,
    "right": 72,
    "wrong": 6,
-   "no_answer": 20
+   "no_answer": 20,
+   "answered": 78,
+   "wrong_place": 0,
+   "matched_non_place": 6
   },
   {
    "test_set": "independent",
@@ -209,7 +269,10 @@
    "should_match": 92,
    "right": 83,
    "wrong": 10,
-   "no_answer": 8
+   "no_answer": 8,
+   "answered": 93,
+   "wrong_place": 1,
+   "matched_non_place": 9
   },
   {
    "test_set": "independent",
@@ -219,7 +282,10 @@
    "should_match": 92,
    "right": 29,
    "wrong": 0,
-   "no_answer": 63
+   "no_answer": 63,
+   "answered": 29,
+   "wrong_place": 0,
+   "matched_non_place": 0
   },
   {
    "test_set": "independent",
@@ -229,7 +295,10 @@
    "should_match": 92,
    "right": 31,
    "wrong": 2,
-   "no_answer": 61
+   "no_answer": 61,
+   "answered": 33,
+   "wrong_place": 0,
+   "matched_non_place": 2
   },
   {
    "test_set": "independent",
@@ -239,7 +308,10 @@
    "should_match": 92,
    "right": 47,
    "wrong": 3,
-   "no_answer": 45
+   "no_answer": 45,
+   "answered": 50,
+   "wrong_place": 0,
+   "matched_non_place": 3
   },
   {
    "test_set": "independent",
@@ -249,7 +321,10 @@
    "should_match": 92,
    "right": 40,
    "wrong": 5,
-   "no_answer": 50
+   "no_answer": 50,
+   "answered": 45,
+   "wrong_place": 2,
+   "matched_non_place": 3
   },
   {
    "test_set": "independent",
@@ -259,7 +334,10 @@
    "should_match": 92,
    "right": 64,
    "wrong": 21,
-   "no_answer": 23
+   "no_answer": 23,
+   "answered": 85,
+   "wrong_place": 5,
+   "matched_non_place": 16
   },
   {
    "test_set": "independent",
@@ -269,7 +347,10 @@
    "should_match": 92,
    "right": 72,
    "wrong": 8,
-   "no_answer": 19
+   "no_answer": 19,
+   "answered": 80,
+   "wrong_place": 1,
+   "matched_non_place": 7
   },
   {
    "test_set": "independent",
@@ -279,7 +360,10 @@
    "should_match": 92,
    "right": 84,
    "wrong": 14,
-   "no_answer": 6
+   "no_answer": 6,
+   "answered": 98,
+   "wrong_place": 2,
+   "matched_non_place": 12
   }
  ]
 }

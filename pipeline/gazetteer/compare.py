@@ -93,7 +93,10 @@ def _measure(cases, answers) -> dict:
     right = sum(1 for i in should if answers[i] == cases[i]["expected_pcode"])
     wrong = sum(1 for i, c in enumerate(cases) if answers[i] and answers[i] != c["expected_pcode"])
     return {"names": len(cases), "should_match": len(should), "right": right, "wrong": wrong,
-            "no_answer": sum(1 for i in should if not answers[i])}
+            "no_answer": sum(1 for i in should if not answers[i]),
+            "answered": sum(1 for a in answers if a),
+            "wrong_place": sum(1 for i in should if answers[i] and answers[i] != cases[i]["expected_pcode"]),
+            "matched_non_place": sum(1 for i, c in enumerate(cases) if answers[i] and not c["expected_pcode"])}
 
 
 def run() -> dict:
@@ -187,6 +190,15 @@ def _write(data, results, methods, cutoff, grid) -> None:
         for label in methods:
             h, o = results[(name, True, label)], results[(name, False, label)]
             lines.append(f"| {label} | {_cell(h['right'], s)} | {_cell(h['wrong'], n)} | {_cell(o['right'], s)} | {_cell(o['wrong'], n)} |")
+        lines.append("")
+        lines += [f"When a method answers ({title.lower()}, with state hints): how many names it answered, how many of "
+                  "those answers were right, and what the wrong ones were.", "",
+                  "| Method | Answered | Right, of the answers | Wrong place | Place given for a name that should match nothing |",
+                  "| --- | --- | --- | --- | --- |"]
+        for label in methods:
+            h = results[(name, True, label)]
+            share = f"{h['right'] / h['answered']:.1%}" if h["answered"] else "–"
+            lines.append(f"| {label} | {h['answered']} | {share} ({h['right']}) | {h['wrong_place']} | {h['matched_non_place']} |")
         lines.append("")
     lines += ["## Choosing the fuzzy cut-off (first test set, with state hints)", "",
               "| Cut-off | Right first time | Wrong matches |", "| --- | --- | --- |"]
