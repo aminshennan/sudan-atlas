@@ -249,6 +249,9 @@ def fig_c():
                 b.append(mono(sx(i), sy(v) + (20 if test_set == "independent" else -12), f"{v:.1f}%", 10.5, ink, "middle",
                               600 if test_set == "independent" else 400))
                 continue
+            if test_set == "first" and i == 0:  # next to its point, clear of the axis
+                b.append(mono(sx(i) - 12, sy(v) + 4, f"{v:.1f}%", 10.5, ink, "end"))
+                continue
             nudge = (34, 14) if (test_set == "first" and i == 2) else (0, -12 if above else 20)
             b.append(mono(sx(i) + nudge[0], sy(v) + nudge[1], f"{v:.1f}%", 10.5, ink, "middle",
                           600 if test_set == "independent" else 400))
