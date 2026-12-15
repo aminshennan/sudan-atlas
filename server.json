@@ -3,7 +3,7 @@
   "name": "io.github.aminshennan/sudan-atlas",
   "title": "Sudan Atlas",
   "description": "Match Sudanese place names (Arabic or English) to official P-codes; get places and boundaries.",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "websiteUrl": "https://sudanatlas.org/docs/#mcp",
   "icons": [
     { "src": "https://sudanatlas.org/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
