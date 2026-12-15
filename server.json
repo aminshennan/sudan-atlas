@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.aminshennan/sudan-atlas",
+  "name": "io.github.sudanatlas/sudan-atlas",
   "title": "Sudan Atlas",
   "description": "Match Sudanese place names (Arabic or English) to official P-codes; get places and boundaries.",
   "version": "0.1.7",

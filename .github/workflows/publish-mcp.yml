@@ -1,0 +1,49 @@
+name: Publish to MCP Registry
+
+# Publishes server.json (the remote MCP server at sudanatlas.org/api/mcp) to the official MCP Registry
+# as io.github.sudanatlas/sudan-atlas. It runs with each packages release, or by hand (Actions ->
+# Publish to MCP Registry -> Run workflow). GitHub OIDC proves the workflow runs in the sudanatlas
+# organization, so no token is stored.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'packages-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write  # OIDC login to the MCP Registry
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.28  # pinned; its Sigstore bundle is verified below
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check server.json matches the release
+        if: github.event_name == 'release'
+        run: |
+          v=$(jq -r .version server.json)
+          [ "${{ github.event.release.tag_name }}" = "packages-v$v" ] || { echo "::error::server.json version $v does not match ${{ github.event.release.tag_name }}"; exit 1; }
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+      - name: Publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
