@@ -27,8 +27,8 @@ test = ["pytest>=8"]
 
 [project.urls]
 Homepage = "https://sudanatlas.org"
-Source = "https://github.com/aminshennan/sudan-atlas/tree/main/packages/py"
-Issues = "https://github.com/aminshennan/sudan-atlas/issues"
+Source = "https://github.com/sudanatlas/sudan-atlas/tree/main/packages/py"
+Issues = "https://github.com/sudanatlas/sudan-atlas/issues"
 Documentation = "https://sudanatlas.org/docs/"
 DOI = "https://doi.org/10.5281/zenodo.24191931"
 

@@ -19,7 +19,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24191931
     description: "Archived on Zenodo"
-repository-code: "https://github.com/aminshennan/sudan-atlas"
+repository-code: "https://github.com/sudanatlas/sudan-atlas"
 url: "https://sudanatlas.org"
 license:
   - MIT

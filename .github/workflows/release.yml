@@ -116,7 +116,7 @@ jobs:
 
   github-packages:
     # A copy of the npm package on GitHub Packages, so it shows on the repository page. GitHub's
-    # registry needs a scoped name, so it is published as @aminshennan/sudan-atlas; installing from
+    # registry needs a scoped name, so it is published as @sudanatlas/sudan-atlas; installing from
     # it needs a GitHub token, so npm (unscoped sudan-atlas) stays the place to install from.
     name: Publish to GitHub Packages
     needs: build
@@ -133,21 +133,21 @@ jobs:
         with:
           node-version: "24"
           registry-url: "https://npm.pkg.github.com"
-          scope: "@aminshennan"
+          scope: "@sudanatlas"
       - name: Publish
         env:
           VERSION: ${{ needs.build.outputs.version }}
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if npm view "@aminshennan/sudan-atlas@$VERSION" version >/dev/null 2>&1; then
-            echo "@aminshennan/sudan-atlas@$VERSION is already on GitHub Packages; nothing to do."
+          if npm view "@sudanatlas/sudan-atlas@$VERSION" version >/dev/null 2>&1; then
+            echo "@sudanatlas/sudan-atlas@$VERSION is already on GitHub Packages; nothing to do."
             exit 0
           fi
           tar -xzf "sudan-atlas-$VERSION.tgz"
           node -e '
             const fs = require("fs");
             const p = JSON.parse(fs.readFileSync("package/package.json", "utf8"));
-            p.name = "@aminshennan/sudan-atlas";
+            p.name = "@sudanatlas/sudan-atlas";
             delete p.scripts; // built and tested in the build job; the unpacked tarball has no build scripts
             p.publishConfig = { registry: "https://npm.pkg.github.com", access: "public" };
             fs.writeFileSync("package/package.json", JSON.stringify(p, null, 2) + "\n");

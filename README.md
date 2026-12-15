@@ -38,7 +38,7 @@ get_localities("SD15")              # the localities of Aj Jazirah
 **AI assistants**: in Claude Code, add the plugin, which brings the skill and the [MCP server](https://sudanatlas.org/docs/#mcp):
 
 ```text
-/plugin marketplace add aminshennan/sudan-atlas
+/plugin marketplace add sudanatlas/sudan-atlas
 /plugin install sudan-atlas@sudan-atlas
 ```
 
@@ -59,7 +59,7 @@ Examples: a [D3 choropleth from a messy spreadsheet](examples/d3-choropleth/), a
 
 When the best candidate scores below 0.82, or another place scores almost as high, `pcode` is `null` (`None` in Python) and `alternatives` lists the candidates: the matcher never guesses silently. "Gallabat" lies on a locality border and "Abyei" can mean the Abyei PCA area or the West Kordofan locality, so both come back as `ambiguous` for a person to decide. A state hint (a P-code or a state name in any spelling) and a level (1 = state, 2 = locality) settle most ambiguity.
 
-We tested the matcher on 299 place names copied from eight public HDX datasets (UNHCR refugee sites, OCHA people reached and 3W, IOM DTM, IPC, schools, floods and population tables): 253 that should match a state or locality and 46 that should match nothing (camps, villages, names shared by several places, header and total rows). With a state hint, it finds the right place first time for 94.9 % of the 253, puts it among the top three for 99.6 %, and named no wrong place for any of the 299. Without a state hint: 85.0 % first time and 2.3 % wrong matches. The threshold was chosen on this same set, so these figures describe it rather than an independent test, and new data will produce some wrong matches; please [report them](https://github.com/aminshennan/sudan-atlas/issues). Details and every failure: [`docs/MATCHER_EVALUATION.md`](docs/MATCHER_EVALUATION.md). The Python and JavaScript packages share the same rules and return identical results.
+We tested the matcher on 299 place names copied from eight public HDX datasets (UNHCR refugee sites, OCHA people reached and 3W, IOM DTM, IPC, schools, floods and population tables): 253 that should match a state or locality and 46 that should match nothing (camps, villages, names shared by several places, header and total rows). With a state hint, it finds the right place first time for 94.9 % of the 253, puts it among the top three for 99.6 %, and named no wrong place for any of the 299. Without a state hint: 85.0 % first time and 2.3 % wrong matches. The threshold was chosen on this same set, so these figures describe it rather than an independent test, and new data will produce some wrong matches; please [report them](https://github.com/sudanatlas/sudan-atlas/issues). Details and every failure: [`docs/MATCHER_EVALUATION.md`](docs/MATCHER_EVALUATION.md). The Python and JavaScript packages share the same rules and return identical results.
 
 **Independent test.** We then measured the matcher once, unchanged, on 148 names it had never seen, from 16 other HDX datasets ([`docs/MATCHER_HOLDOUT.md`](docs/MATCHER_HOLDOUT.md)). With a state hint it found the right place first time for 90.2 % of the 92 state and locality names (95 % range 82–95 %) and sent one of them to a wrong place. But 9 of the 56 village, camp and market names, which should match nothing, were matched to a locality, mostly where the data had no state column or the site is named after its town. Give the state whenever you have it, and check any match that comes from a village, camp, market or site column.
 
@@ -96,7 +96,7 @@ The matcher and its evaluation are described in a technical report:
 
 ## Help improve it
 
-Found a spelling the matcher misses, or a name that should match differently? [Open an issue](https://github.com/aminshennan/sudan-atlas/issues/new) with the name as written and the place it refers to. Every new spelling is reviewed before it is added.
+Found a spelling the matcher misses, or a name that should match differently? [Open an issue](https://github.com/sudanatlas/sudan-atlas/issues/new) with the name as written and the place it refers to. Every new spelling is reviewed before it is added.
 
 ## Licence
 
