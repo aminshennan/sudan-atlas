@@ -38,7 +38,7 @@ If you use sudan-atlas in a report, paper or product, please cite it:
 
 > Shennan, A. (2026). *Sudan Atlas: official names, P-codes and boundaries for Sudan's states and localities*. Zenodo. https://doi.org/10.5281/zenodo.24191931
 
-Website, map and map-maker: https://atlas-sudan.vercel.app
+Website, map and map-maker: https://sudanatlas.org
 
 ## Licences and sources
 

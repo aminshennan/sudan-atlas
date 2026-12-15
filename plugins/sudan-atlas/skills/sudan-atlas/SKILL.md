@@ -8,18 +8,18 @@ license: MIT (this skill). Data: CC BY 3.0 IGO (boundaries), CC BY 4.0 (spelling
 
 Sudan Atlas gives the official names (Arabic and English), P-codes and boundaries of Sudan's 18 states, the Abyei PCA area and 189 localities, from OCHA's COD-AB for Sudan (version v03), and matches names written any way to them.
 
-- Website and map-maker: https://atlas-sudan.vercel.app
-- MCP server: `https://atlas-sudan.vercel.app/api/mcp`
+- Website and map-maker: https://sudanatlas.org
+- MCP server: `https://sudanatlas.org/api/mcp`
 - Packages: `pip install sudan-atlas`, `npm install sudan-atlas`
 - Cite: Sudan Atlas, https://doi.org/10.5281/zenodo.24191931
 
 ## Choose how to reach it
 
 1. If the Sudan Atlas MCP tools are available (`match_place_name`, `match_place_names`, `search_places`, `get_place`, `list_places`, `get_boundary`), use them.
-2. If they are not, and the user wants them, they can add the server. In Claude Code: `claude mcp add --transport http sudan-atlas https://atlas-sudan.vercel.app/api/mcp`.
+2. If they are not, and the user wants them, they can add the server. In Claude Code: `claude mcp add --transport http sudan-atlas https://sudanatlas.org/api/mcp`.
 3. When you are writing or running code, or the data is sensitive, use the packages instead: they run entirely on the user's machine (see "In code" below).
 
-Names sent to the MCP server are processed on the Sudan Atlas server and not stored. Send only the place-name column (and the state, if there is one), never whole rows: humanitarian files often hold personal data. For files the user would rather keep on their device, point them to the map-maker at https://atlas-sudan.vercel.app/maker/, which works entirely in the browser.
+Names sent to the MCP server are processed on the Sudan Atlas server and not stored. Send only the place-name column (and the state, if there is one), never whole rows: humanitarian files often hold personal data. For files the user would rather keep on their device, point them to the map-maker at https://sudanatlas.org/maker/, which works entirely in the browser.
 
 ## The rules that matter
 
@@ -95,7 +95,7 @@ r.pcode;                                   // "SD02114", or null: then look at r
 const shape = await getFeature("SD02114", "medium");
 ```
 
-Full documentation: https://atlas-sudan.vercel.app/docs/
+Full documentation: https://sudanatlas.org/docs/
 
 ## Credit
 
