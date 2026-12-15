@@ -127,7 +127,7 @@ def fetch_wikidata() -> dict:
     query = (config.ROOT / "pipeline" / "gazetteer" / "wikidata.rq").read_text()
     url = f"{WIKIDATA_SPARQL}?{urllib.parse.urlencode({'query': query, 'format': 'json'})}"
     request = urllib.request.Request(url, headers={
-        "User-Agent": "sudan-atlas-pipeline (https://github.com/aminshennan/sudan-atlas)",
+        "User-Agent": "sudan-atlas-pipeline (https://github.com/sudanatlas/sudan-atlas)",
         "Accept": "application/sparql-results+json",
     })
     with urllib.request.urlopen(request, context=_context(), timeout=300) as response:

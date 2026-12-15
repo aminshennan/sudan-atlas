@@ -59,4 +59,4 @@ Each licence covers its own files:
 | Places, spellings (`variants.json`), rules | CC BY 4.0 | "Sudan Atlas"; sources include GeoNames (CC BY 4.0) and Wikidata (CC0) |
 | OpenStreetMap town spellings (`variants_osm.json` only) | ODbL 1.0 | "© OpenStreetMap contributors" |
 
-The OpenStreetMap spellings are kept in their own file, so the ODbL's share-alike applies to that file alone, not to the boundaries or the other data. Matching results are not under the ODbL. Boundaries do not imply any opinion on the legal status of any territory. Details: https://github.com/aminshennan/sudan-atlas/blob/main/LICENSE-DATA
+The OpenStreetMap spellings are kept in their own file, so the ODbL's share-alike applies to that file alone, not to the boundaries or the other data. Matching results are not under the ODbL. Boundaries do not imply any opinion on the legal status of any territory. Details: https://github.com/sudanatlas/sudan-atlas/blob/main/LICENSE-DATA

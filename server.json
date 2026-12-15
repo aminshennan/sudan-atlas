@@ -10,7 +10,7 @@
     { "src": "https://sudanatlas.org/logo.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
   ],
   "repository": {
-    "url": "https://github.com/aminshennan/sudan-atlas",
+    "url": "https://github.com/sudanatlas/sudan-atlas",
     "source": "github"
   },
   "remotes": [

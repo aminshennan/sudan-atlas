@@ -16,7 +16,7 @@
   "license": "MIT AND CC-BY-3.0-IGO AND CC-BY-4.0 AND ODbL-1.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aminshennan/sudan-atlas.git",
+    "url": "git+https://github.com/sudanatlas/sudan-atlas.git",
     "directory": "packages/js"
   },
   "homepage": "https://sudanatlas.org",
