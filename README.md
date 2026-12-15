@@ -11,7 +11,7 @@ An open toolkit that turns messy Sudanese place names into official codes, and g
 - **a skill for AI assistants**, and a Claude Code plugin that adds it together with the Sudan Atlas MCP server;
 - **an evaluation** of the matcher on real humanitarian data.
 
-> **Status:** packages 0.1.6 on [npm](https://www.npmjs.com/package/sudan-atlas) and [PyPI](https://pypi.org/project/sudan-atlas/); data release 2026.1 (COD-AB Sudan v03).
+> **Status:** packages 0.1.7 on [npm](https://www.npmjs.com/package/sudan-atlas) and [PyPI](https://pypi.org/project/sudan-atlas/); data release 2026.1 (COD-AB Sudan v03).
 
 **Use it online:** the website [sudanatlas.org](https://sudanatlas.org) is built on this toolkit: a [map](https://sudanatlas.org/map/) of every state and locality, a [map-maker](https://sudanatlas.org/maker/) that turns a spreadsheet of place names into a map (in the browser; files never leave your device), and the [documentation](https://sudanatlas.org/docs/).
 
