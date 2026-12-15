@@ -24,8 +24,8 @@ url: "https://sudanatlas.org"
 license:
   - MIT
   - CC-BY-4.0
-version: 0.1.5
-date-released: 2026-11-22
+version: 0.1.6
+date-released: 2026-12-15
 keywords:
   - Sudan
   - P-codes
