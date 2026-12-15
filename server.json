@@ -4,10 +4,10 @@
   "title": "Sudan Atlas",
   "description": "Match Sudanese place names (Arabic or English) to official P-codes; get places and boundaries.",
   "version": "0.1.5",
-  "websiteUrl": "https://atlas-sudan.vercel.app/docs/#mcp",
+  "websiteUrl": "https://sudanatlas.org/docs/#mcp",
   "icons": [
-    { "src": "https://atlas-sudan.vercel.app/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
-    { "src": "https://atlas-sudan.vercel.app/logo.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    { "src": "https://sudanatlas.org/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://sudanatlas.org/logo.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
   ],
   "repository": {
     "url": "https://github.com/aminshennan/sudan-atlas",
@@ -16,7 +16,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://atlas-sudan.vercel.app/api/mcp"
+      "url": "https://sudanatlas.org/api/mcp"
     }
   ]
 }

@@ -13,7 +13,7 @@ An open toolkit that turns messy Sudanese place names into official codes, and g
 
 > **Status:** packages 0.1.5 on [npm](https://www.npmjs.com/package/sudan-atlas) and [PyPI](https://pypi.org/project/sudan-atlas/); data release 2026.1 (COD-AB Sudan v03).
 
-**Use it online:** the website [atlas-sudan.vercel.app](https://atlas-sudan.vercel.app) is built on this toolkit: a [map](https://atlas-sudan.vercel.app/map/) of every state and locality, a [map-maker](https://atlas-sudan.vercel.app/maker/) that turns a spreadsheet of place names into a map (in the browser; files never leave your device), and the [documentation](https://atlas-sudan.vercel.app/docs/).
+**Use it online:** the website [sudanatlas.org](https://sudanatlas.org) is built on this toolkit: a [map](https://sudanatlas.org/map/) of every state and locality, a [map-maker](https://sudanatlas.org/maker/) that turns a spreadsheet of place names into a map (in the browser; files never leave your device), and the [documentation](https://sudanatlas.org/docs/).
 
 ## Quick start
 
@@ -35,14 +35,14 @@ get_localities("SD15")              # the localities of Aj Jazirah
 
 **In a browser with no build step**: `import { match } from "https://cdn.jsdelivr.net/npm/sudan-atlas@0.1/dist/index.js"`; the data files are on jsDelivr too, under `…/sudan-atlas@0.1/data/`.
 
-**AI assistants**: in Claude Code, add the plugin, which brings the skill and the [MCP server](https://atlas-sudan.vercel.app/docs/#mcp):
+**AI assistants**: in Claude Code, add the plugin, which brings the skill and the [MCP server](https://sudanatlas.org/docs/#mcp):
 
 ```text
 /plugin marketplace add aminshennan/sudan-atlas
 /plugin install sudan-atlas@sudan-atlas
 ```
 
-Or add the server alone, in any client that supports remote MCP servers: `claude mcp add --transport http sudan-atlas https://atlas-sudan.vercel.app/api/mcp`. The skill works in other agents too: copy [`plugins/sudan-atlas/skills/sudan-atlas/`](plugins/sudan-atlas/skills/sudan-atlas/SKILL.md) into the agent's skills folder. Names sent to the MCP server are processed on the server and not stored; each address may make 60 requests a minute.
+Or add the server alone, in any client that supports remote MCP servers: `claude mcp add --transport http sudan-atlas https://sudanatlas.org/api/mcp`. The skill works in other agents too: copy [`plugins/sudan-atlas/skills/sudan-atlas/`](plugins/sudan-atlas/skills/sudan-atlas/SKILL.md) into the agent's skills folder. Names sent to the MCP server are processed on the server and not stored; each address may make 60 requests a minute.
 
 Examples: a [D3 choropleth from a messy spreadsheet](examples/d3-choropleth/), a [state-and-locality picker](examples/dropdown/), and a [Python notebook](examples/python/sudan_atlas_quickstart.ipynb).
 

@@ -20,7 +20,7 @@ identifiers:
     value: 10.5281/zenodo.24191931
     description: "Archived on Zenodo"
 repository-code: "https://github.com/aminshennan/sudan-atlas"
-url: "https://atlas-sudan.vercel.app"
+url: "https://sudanatlas.org"
 license:
   - MIT
   - CC-BY-4.0
